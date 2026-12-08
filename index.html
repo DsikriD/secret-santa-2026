@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#183f35"><meta name="description" content="Твой получатель. Пусть до вручения подарка всё останется сюрпризом."><title>Секрет раскрыт. Тайный Санта</title>
+<style>
+@font-face{font-family:Manrope;src:url('assets/manrope-regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url('assets/manrope-semibold.ttf') format('truetype');font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:Manrope;src:url('assets/manrope-extrabold.ttf') format('truetype');font-style:normal;font-weight:800;font-display:swap}
+*{box-sizing:border-box} :root{color-scheme:dark;--forest:#183f35;--cream:#fff8e9;--lime:#e4fa8b;--red:#fa684e;--ink:#193f35}
+body{margin:0;background:var(--forest);color:var(--cream);font:400 16px/1.6 Manrope,"Segoe UI",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
+.page{max-width:1440px;margin:auto;padding:25px 48px 0;position:relative}
+header{display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;z-index:10}
+.brand{display:flex;align-items:center;gap:11px;font-size:19px;line-height:1.04;font-weight:800;letter-spacing:-.7px}
+.brand-mark{color:var(--red);font-size:45px;font-family:Arial,sans-serif;line-height:1;transform:rotate(-12deg)}
+.season{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:600;letter-spacing:.3px}
+.season-line{width:37px;height:1px;background:#fff8e960}
+.poster{position:relative;min-height:790px;max-width:1280px;margin:0 auto}
+.headline{position:relative;z-index:2;margin:25px auto 0;text-align:center;font-size:clamp(92px,11.8vw,156px);font-weight:800;line-height:.87;letter-spacing:-9px;max-width:1020px;text-transform:uppercase;pointer-events:none}
+.headline span{display:block;color:var(--lime)}
+.greeting{position:relative;z-index:7;color:#e3e8d6;text-align:center;max-width:520px;margin:22px auto 0;font-size:15px;line-height:1.6}
+.reveal-wrap{position:relative;z-index:6;width:min(510px,47%);margin:23px auto 0;transform:rotate(-3deg)}
+.ticket{color:var(--ink);background:var(--lime);border:0;border-radius:0;position:relative;clip-path:polygon(0 0,calc(100% - 32px) 0,100% 32px,100% 100%,28px 100%,0 calc(100% - 28px))}
+.ticket:after{content:"";position:absolute;right:17px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--forest);box-shadow:0 0 0 4px #193f3518;pointer-events:none}
+.ticket-label{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 16px;padding-right:25px;color:var(--ink);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600}
+.label-badge{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-size:12px;font-weight:800;letter-spacing:1.1px}
+.label-badge:before{content:"✳";color:var(--red);font-family:Arial,sans-serif;font-size:22px;line-height:1}
+h2{font-size:37px;line-height:1.14;font-weight:800;letter-spacing:-1.6px;margin:0 0 20px;overflow-wrap:anywhere;position:relative}
+.table-note{font-size:15px;line-height:1.5;color:#31523b;margin:0 0 10px}
+.secret{display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:1.6;color:#31523b;margin:18px 0 0;padding-top:14px;border-top:1px dashed #193f3559;position:relative}
+.secret svg{width:14px;height:16px;flex-shrink:0;margin-top:2px;fill:none;stroke:var(--ink);stroke-width:1.4}
+.paper-bottom{display:flex;justify-content:space-between;align-items:center;color:#31523b;font-size:11px;letter-spacing:1.2px;margin-top:18px;font-weight:600;text-transform:uppercase}
+.paper-bottom svg{width:22px;height:22px;stroke:var(--red);fill:none;stroke-width:1.7}
+.empty h2{font-size:34px}.empty p{color:var(--ink)}.error{background:#ffdfd3;color:#99412f;padding:12px 14px;border-radius:8px;font-size:14px}.empty .error{color:#99412f}
+.collage{position:absolute;inset:0;pointer-events:none;z-index:4}
+.cutout{position:absolute;object-fit:contain;filter:drop-shadow(0 8px 1px #082a2326);max-width:40%;user-select:none}
+.doodle{position:absolute;pointer-events:none;z-index:1}.d1{width:60px;height:70px;left:12%;top:65px;color:var(--red);transform:rotate(12deg)}.d2{width:45px;height:54px;right:15%;top:504px;color:var(--lime);transform:rotate(-13deg)}
+.scribble{position:absolute;left:7%;top:512px;width:100px;height:25px;fill:none;stroke:var(--red);stroke-width:3;transform:rotate(-12deg);z-index:2}
+.orbit{position:absolute;left:50%;top:280px;transform:translateX(-50%) rotate(-12deg);width:98%;height:430px;border:1px solid #c9dfa425;border-radius:50%;pointer-events:none;z-index:0}
+.margin-note{position:absolute;left:2%;top:615px;max-width:115px;font-size:13px;line-height:1.4;color:#ced7be;transform:rotate(-8deg)}
+.ribbon{position:relative;z-index:7;margin:5px -48px 0;background:var(--lime);color:var(--ink);transform:rotate(-1.5deg);padding:12px 0;overflow:hidden;font-size:18px;line-height:1.3;font-weight:800;letter-spacing:1px}
+.ribbon-inner{display:flex;gap:32px;justify-content:center;white-space:nowrap;min-width:max-content}
+.ribbon b{color:var(--red);font-size:23px;line-height:1}
+.motion{position:fixed;left:-10000px;bottom:15px;z-index:30;background:var(--cream);border:0;color:var(--ink);padding:10px 15px;font:inherit;font-size:14px}
+.motion:focus-visible{left:15px;outline:2px solid var(--red);outline-offset:3px}
+.noscript{position:relative;z-index:10;padding:15px;background:var(--cream);color:var(--ink)}[hidden]{display:none!important}
+
+
+
+
+/* One 1440 x 960 artboard. Resize the whole poster, never its individual parts. */
+html,body{width:100%;height:100%;overflow:hidden}
+body{position:relative}
+.page{position:absolute;left:50%;top:calc(50% - 8px);width:1440px;height:960px;max-width:none;padding:0;margin:0;transform:translate(-50%,-50%) scale(var(--poster-scale,.1));transform-origin:center center}
+header{position:absolute;left:40px;right:40px;top:20px;height:45px}
+.poster{position:absolute;left:40px;right:40px;top:75px;width:auto;height:805px;min-height:0;max-width:none;margin:0;padding:0;display:block}
+.headline{position:absolute;left:50%;top:8px;transform:translateX(-50%);width:1000px;max-width:none;margin:0;font-size:124px;line-height:.87;letter-spacing:-7px}
+.greeting{position:absolute;left:50%;top:235px;transform:translateX(-50%);width:700px;max-width:none;margin:0;font-size:15px;line-height:1.6}
+.reveal-wrap{position:absolute;left:50%;top:290px;transform:translateX(-50%);width:520px;margin:0;padding:0}
+.ticket{height:330px;display:flex;flex-direction:column;padding:24px 30px 19px 32px;transform:rotate(-2deg)}
+.ticket-label{margin-bottom:12px;flex-shrink:0}h2{font-size:38px;line-height:1.08;margin-bottom:20px;max-height:none;overflow:visible;flex-shrink:0}
+#ticket h2{flex:1;display:flex;align-items:center;min-height:0;margin:6px 0 16px;font-size:48px;line-height:1.04;letter-spacing:-1.8px}
+.secret{margin-top:12px;padding-top:10px;flex-shrink:0}.paper-bottom{margin-top:12px;flex-shrink:0}
+.empty p{margin:8px 0}.empty h2{flex-shrink:1}.empty .error{overflow:auto}
+.collage{position:absolute;inset:0;pointer-events:none;z-index:4}
+.memes-rail{position:absolute;top:280px;width:320px;height:525px}
+.memes-left{left:0}.memes-right{right:0}
+.cell{position:absolute;padding:10px}
+.memes-rail .cutout{position:static;inset:auto;width:100%;height:100%;max-width:100%;max-height:none;object-fit:contain;filter:drop-shadow(0 6px 1px #082a2320)}
+.wave{left:0;top:5px;width:260px;height:285px}
+.dancing-cat{right:20px;top:318px;width:195px;height:180px}
+.side-eye{left:0;top:175px;width:180px;height:200px}
+.singing{right:0;top:325px;width:150px;height:170px}
+.kitten{right:12px;top:-45px;width:200px;height:220px}
+.memes-rail .c1{transform:rotate(-9deg)}.memes-rail .c3{transform:rotate(8deg)}
+.memes-rail .c8{transform:rotate(-4deg)}.memes-rail .c4{transform:rotate(6deg)}.memes-rail .c9{transform:rotate(7deg);clip-path:none}
+.top-cap{width:160px;height:165px;max-width:none;object-fit:contain;z-index:4}
+.c10{width:190px;height:205px;left:10px;right:auto;top:15px;transform:rotate(-10deg)}.c2{width:155px;height:165px;right:10px;left:auto;top:35px;transform:rotate(12deg)}
+.after-letter{display:flex;align-items:center;justify-content:flex-end;gap:25px;padding:0 40px;margin-top:0;height:175px}
+.bottom-meme{position:relative;z-index:4;height:175px;width:180px;flex-shrink:0;padding:4px;margin:0;pointer-events:none}
+.bottom-meme .cutout{position:static;inset:auto;max-width:100%;width:100%;height:100%;object-fit:contain;transform:rotate(8deg)}
+.margin-note{display:none}.orbit{top:300px;height:455px;width:98%;max-width:100%;transform:translateX(-50%) rotate(-12deg)}.scribble{display:none}.d2{display:none}.d1{left:14%;top:55px;width:42px;height:50px}
+.ribbon{position:absolute;left:50%;right:auto;width:var(--ribbon-width,1440px);top:890px;margin:0;padding:7px 0;font-size:16px;transform:translateX(-50%);border-radius:0}
+.motion{position:absolute}.noscript{position:absolute;left:40px;right:40px;bottom:70px}
+
+/* Card details and motion are contained inside the artboard's safe zones. */
+.headline .headline-top{color:var(--cream)}
+.headline span{animation:word-enter .9s cubic-bezier(.16,1,.3,1) both}
+.headline .headline-bottom{animation-delay:.1s}
+.greeting{animation:soft-enter .7s .25s both}
+.ticket{animation:letter-enter 1s .18s cubic-bezier(.16,1,.3,1) both}
+.tag-string{position:absolute;right:-44px;top:-50px;width:138px;height:94px;fill:none;stroke:var(--lime);stroke-width:1.3;stroke-linecap:round;pointer-events:none;z-index:2}
+.paper-bottom{padding-top:8px}
+.collage{animation:soft-enter 1s .35s both}
+.after-letter{animation:soft-enter .8s .5s both}
+.cutout{--tilt:0deg;--sway:8px;--lift:-18px;animation:sticker-float 3.8s ease-in-out infinite;will-change:transform}
+.c1{--tilt:-9deg;animation-delay:-2.1s!important}.c2{--tilt:12deg;--sway:-5px;animation-delay:-1.2s!important}
+.c3{--tilt:8deg;--lift:-9px;animation-delay:-4s!important}.c4{--tilt:6deg;--lift:-9px;animation-delay:-2.8s!important}
+.c7{--tilt:8deg;--lift:-8px;animation-delay:-.8s!important}.c8{--tilt:-4deg;--sway:-5px;animation-delay:-3.3s!important}
+.c9{--tilt:7deg;--lift:-12px;animation-delay:-.5s!important}.c10{--tilt:-10deg;animation-delay:-5s!important}
+.brand-mark{animation:brand-turn 20s linear infinite}
+.orbit{border-color:#c9dfa431}
+@keyframes word-enter{from{opacity:0;transform:translateY(24px) rotate(-1.5deg)}to{opacity:1;transform:translateY(0) rotate(0)}}
+@keyframes soft-enter{from{opacity:0}to{opacity:1}}
+@keyframes letter-enter{from{opacity:0;transform:translateY(30px) rotate(-5deg) scale(.97)}to{opacity:1;transform:translateY(0) rotate(-2deg) scale(1)}}
+@keyframes sticker-float{0%,100%{transform:translate(0,0) rotate(var(--tilt))}50%{transform:translate(var(--sway),var(--lift)) rotate(calc(var(--tilt) + 4deg))}}
+@keyframes brand-turn{from{transform:rotate(-12deg)}to{transform:rotate(348deg)}}
+
+.ribbon-inner{width:max-content;min-width:0;display:flex;justify-content:flex-start;gap:0;animation:ticker-shift 52s linear infinite;will-change:transform}
+.ribbon-group{display:flex;align-items:center;justify-content:space-around;flex-shrink:0;min-width:max(2120px,var(--ribbon-width,1440px));gap:28px;padding:0 14px;white-space:nowrap}
+@keyframes ticker-shift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.secret-tag{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-size:11px;font-weight:600;letter-spacing:.5px;white-space:nowrap}
+.secret-tag:before{content:"✦";font-size:14px;line-height:1}
+
+/* Continuous motion remains visible after the first entrance has finished. */
+.reveal-wrap{animation:letter-bob 4.8s 1.2s ease-in-out infinite;will-change:transform}
+.headline .headline-bottom{background:linear-gradient(110deg,var(--lime) 20%,var(--cream) 42%,var(--lime) 64%);background-size:260% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:word-enter .9s .1s cubic-bezier(.16,1,.3,1) both,headline-shine 5s 1s linear infinite}
+.orbit{animation:orbit-breathe 8s ease-in-out infinite}
+@keyframes letter-bob{0%,100%{transform:translate(-50%,0) rotate(.6deg)}50%{transform:translate(-50%,-10px) rotate(-.6deg)}}
+@keyframes headline-shine{from{background-position:140% 0}to{background-position:-120% 0}}
+@keyframes orbit-breathe{0%,100%{transform:translateX(-50%) rotate(-12deg) scale(1)}50%{transform:translateX(-50%) rotate(-8deg) scale(1.02)}}
+
+.ticket .paper-bottom{margin-top:8px;padding-top:6px}
+.ticket .secret{line-height:1.5}
+
+/* A quiet layer of wrapping ribbons, foil stars and light behind the poster. */
+body{background:radial-gradient(ellipse at 12% 18%,#284b3e 0,transparent 45%),radial-gradient(ellipse at 93% 78%,#244e40 0,transparent 42%),var(--forest)}
+.page{isolation:isolate}
+.backdrop{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 18% 55%,#c7dc9220 0,transparent 32%),radial-gradient(ellipse at 85% 22%,#bbcf8b12 0,transparent 30%)}
+.backdrop svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.gift-ribbons{fill:none;stroke-width:1.3;stroke-linecap:round}
+.ribbon-echo{opacity:.42;stroke-width:.7}
+.foil-star{fill:#e4fa8b05;stroke:#e4fa8b;stroke-width:1.2;opacity:.16;transform-box:fill-box;transform-origin:center;animation:foil-drift 14s ease-in-out infinite}
+.foil-star:nth-of-type(2){animation-delay:-5s}.foil-star:nth-of-type(3){animation-delay:-9s}
+.dot-cloud{opacity:.15}
+.spark{position:absolute;left:var(--x);top:var(--y);width:var(--size,5px);height:var(--size,5px);border-radius:50%;background:var(--lime);opacity:.4;animation:spark-drift var(--speed,7s) var(--phase,0s) ease-in-out infinite}
+.spark.cross{width:var(--size,14px);height:var(--size,14px);border-radius:0;background:none;color:var(--lime)}
+.spark.cross:before,.spark.cross:after{content:"";position:absolute;left:50%;top:0;width:1px;height:100%;background:currentColor;transform:translateX(-50%)}
+.spark.cross:after{transform:translateX(-50%) rotate(90deg)}
+.spark.coral{color:var(--red);background:var(--red)}.spark.cross.coral{background:none}
+@keyframes foil-drift{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(5deg) translateY(-12px)}}
+@keyframes spark-drift{0%,100%{opacity:.18;transform:translateY(0) scale(.8)}50%{opacity:.65;transform:translateY(-13px) scale(1.15)}}
+html.motion-paused *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+</style>
+</head><body><div class="page">
+<div class="backdrop" aria-hidden="true">
+<svg viewBox="0 0 1440 960" focusable="false">
+<defs><linearGradient id="ribbon-foil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4fa8b" stop-opacity=".04"/><stop offset=".45" stop-color="#e4fa8b" stop-opacity=".22"/><stop offset="1" stop-color="#fa684e" stop-opacity=".14"/></linearGradient><pattern id="foil-dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#e4fa8b"/></pattern></defs>
+<g class="gift-ribbons" stroke="url(#ribbon-foil)"><path d="M-95 370C70 390 335 290 342 175S185 95 242 210 430 280 421 363"/><path class="ribbon-echo" d="M-95 382C70 402 350 302 353 175S175 82 231 214 418 294 410 365"/><path d="M1490 490C1240 495 1064 600 1093 760S1304 917 1236 801 1046 835 970 860"/><path class="ribbon-echo" d="M1490 502C1240 507 1052 598 1082 762S1317 930 1248 796 1047 846 976 872"/></g>
+<g class="foil-star"><path d="M1075 78Q1084 155 1157 166 1084 177 1075 254 1066 177 993 166 1066 155 1075 78Z"/></g>
+<g class="foil-star"><path d="M336 627Q345 688 403 696 345 704 336 765 327 704 269 696 327 688 336 627Z"/></g>
+<g class="foil-star"><path d="M126 770Q131 806 167 811 131 816 126 852 121 816 85 811 121 806 126 770Z"/></g>
+<g class="dot-cloud" fill="url(#foil-dots)"><path d="M48 275h140v40H48zM290 420h110v65H290zM1000 270h155v55h-155zM1240 680h130v60h-130zM365 815h130v40H365z"/></g>
+</svg>
+<i class="spark cross" style="--x:29%;--y:10%;--size:14px;--phase:-2s"></i><i class="spark" style="--x:20%;--y:39%;--phase:-4s"></i><i class="spark cross coral" style="--x:8%;--y:63%;--size:13px;--phase:-1s;--speed:8s"></i><i class="spark" style="--x:32%;--y:78%;--size:3px;--phase:-5s"></i><i class="spark cross" style="--x:44%;--y:84%;--size:10px;--phase:-3s;--speed:9s"></i><i class="spark" style="--x:74%;--y:35%;--size:4px;--phase:-2s"></i><i class="spark cross" style="--x:95%;--y:45%;--size:16px;--phase:-6s"></i><i class="spark coral" style="--x:72%;--y:78%;--size:4px;--phase:-4s"></i><i class="spark" style="--x:89%;--y:84%;--size:4px;--phase:-1s;--speed:8s"></i>
+</div>
+<header><div class="brand"><span class="brand-mark" aria-hidden="true">✳</span><span>тайный<br>санта.</span></div><div class="season"><span>ДЕКАБРЬ</span><span class="season-line"></span><span>2026</span></div></header>
+<main class="poster">
+<div class="orbit" aria-hidden="true"></div><h1 class="headline"><span class="headline-top">Секрет</span><span class="headline-bottom">раскрыт.</span></h1>
+<p class="greeting" id="greeting">Твоя маленькая новогодняя миссия ждёт в письме.</p>
+<svg class="doodle d1" viewBox="0 0 60 70" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M30 2v66M2 35h56M9 10l42 50M9 60l42-50"/></svg>
+<svg class="doodle d2" viewBox="0 0 60 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M30 2v66M2 35h56M9 10l42 50M9 60l42-50"/></svg>
+<div class="reveal-wrap"><svg class="tag-string" viewBox="0 0 138 94" aria-hidden="true"><path d="M67 65C98 55 132 28 102 17S34 21 67 65M67 65c22 27 57 17 70 7"/></svg><section class="ticket" id="ticket" aria-labelledby="recipient" hidden><div class="ticket-label"><span class="label-badge">Твой получатель</span><span class="secret-tag">Храни секрет</span></div><h2 id="recipient"></h2><p class="table-note">Пожелания к подарку — в общей таблице Excel.</p><p class="secret" id="secret"><svg viewBox="0 0 16 18" aria-hidden="true"><rect x="3" y="7" width="10" height="8" rx="2"/><path d="M5 7V5a3 3 0 0 1 6 0v2M8 10v2"/></svg><span>Не пересылай эту ссылку. Пусть до вручения подарка всё останется сюрпризом.</span></p><div class="paper-bottom"><span>С теплом, твой Тайный Санта</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M1 12h22M4 4l16 16M4 20 20 4"/></svg></div></section><section class="ticket empty" id="empty"><p class="label-badge">Только между нами</p><h2>Каждый подарок начинается с секрета.</h2><p>Открой эту страницу по кнопке из своего письма, чтобы узнать своего получателя.</p><p class="error" id="error" hidden></p></section><div class="after-letter"><div class="bottom-meme" aria-hidden="true"><img class="cutout c7" src="assets/replacement-dog.gif" alt=""></div></div></div>
+<div class="collage" aria-hidden="true">
+
+<img class="cutout top-cap c10" src="assets/replacement-cat.gif" alt="">
+<img class="cutout top-cap c2" src="assets/cat-2.gif" alt="">
+<div class="memes-rail memes-left"><div class="cell wave"><img class="cutout c1" src="assets/cat-1.gif" alt=""></div><div class="cell dancing-cat"><img class="cutout c3" src="assets/cat-3.gif" alt=""></div></div>
+<div class="memes-rail memes-right"><div class="cell side-eye"><img class="cutout c8" src="assets/meme-8.gif" alt=""></div><div class="cell singing"><img class="cutout c4" src="assets/cat-4.gif" alt=""></div><div class="cell kitten"><img class="cutout c9" src="assets/replacement-pickle.gif" alt=""></div></div>
+
+</div>
+<svg class="scribble" viewBox="0 0 100 25" aria-hidden="true"><path d="M0 14c10-15 12 20 24 0s15 20 26 0 12 20 25 0 16 15 25-2"/></svg><p class="margin-note" aria-hidden="true">маленький секрет,<br>большая радость.</p>
+</main>
+<div class="ribbon" aria-hidden="true"><div class="ribbon-inner"><div class="ribbon-group"><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b></div><div class="ribbon-group"><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b><span>ДАРИ ОТ ДУШИ</span><b>✳</b><span>ХРАНИ СЕКРЕТ</span><b>✳</b></div></div></div>
+<button class="motion" id="motion" type="button">Остановить анимацию</button><noscript><p class="noscript">Разреши JavaScript для этой страницы, чтобы увидеть своего получателя.</p></noscript>
+</div>
+<script>
+'use strict';
+
+// Preserve the same composition at every viewport size; both axes constrain the scale.
+function fitPoster(){
+ const root=document.documentElement;
+ const scale=Math.max(0,Math.min((root.clientWidth-32)/1440,(Math.min(window.innerHeight,root.clientHeight)-48)/960));
+ root.style.setProperty('--poster-scale',String(scale));
+ // Compensate for the scaled artboard so the ribbon always meets the viewport edges.
+ root.style.setProperty('--ribbon-width',(scale>0?root.clientWidth/scale:1440)+'px');
+}
+fitPoster();window.addEventListener('resize',fitPoster,{passive:true});
+
+try{const token=location.hash.slice(1);if(token){if(token.length>24000||!/^v1\.[A-Za-z0-9_-]+$/.test(token))throw Error('format');const data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(token.slice(3).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));if(data.v!==1||typeof data.name!=='string'||typeof data.to!=='string'||data.name.length>200||data.to.length>200||(data.wishes!==undefined&&(typeof data.wishes!=='string'||data.wishes.length>12000))||!Number.isInteger(data.meme)||data.meme<0||data.meme>4)throw Error('data');document.getElementById('greeting').textContent='Привет, '+data.name+'. Теперь ты знаешь, кого порадовать.';document.getElementById('recipient').textContent=data.to;document.getElementById('ticket').hidden=false;document.getElementById('empty').hidden=true;}}
+catch(error){document.getElementById('error').textContent='Кажется, ссылка обрезалась. Открой её ещё раз кнопкой из письма.';document.getElementById('error').hidden=false;console.warn('Personal link could not be decoded.');}
+const images=[...document.querySelectorAll('.cutout')];let running=true;const motion=document.getElementById('motion');
+function pause(){document.documentElement.classList.add('motion-paused');for(const image of images){if(!image.complete||!image.naturalWidth)continue;const canvas=document.createElement('canvas');canvas.width=image.naturalWidth;canvas.height=image.naturalHeight;canvas.getContext('2d').drawImage(image,0,0);image.dataset.animation=image.dataset.animation||image.getAttribute('src');image.src=canvas.toDataURL();}running=false;motion.textContent='Продолжить анимацию';}
+motion.addEventListener('click',()=>{if(running)pause();else{document.documentElement.classList.remove('motion-paused');for(const image of images)if(image.dataset.animation)image.src=image.dataset.animation;running=true;motion.textContent='Остановить анимацию';}});
+
+</script></body></html>
